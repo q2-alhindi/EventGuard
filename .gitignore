@@ -1,0 +1,30 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Security logs and event data
+*.log
+*.evtx
+logs/
+data/
+
+# Local databases
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+
+# VS Code settings
+.vscode/
+
+# Testing cache
+.pytest_cache/
+
+.venv_old/
